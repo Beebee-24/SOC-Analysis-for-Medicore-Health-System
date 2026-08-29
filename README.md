@@ -108,6 +108,10 @@ This project demonstrates a practical SOC workflow:
 
 It provided hands-on experience with network security, threat detection, SIEM analysis, incident response, firewall configuration, and security hardening within a simulated healthcare environment.
 
+Full project Report: 
+
+https://github.com/Beebee-24/Threat Detection Capstone Report for-Medicore-Health-System/blob/main/SOC%20ANALYSIS%20PROJECT%201.pdf
+
 ## Repository Contents
 
 * Network architecture and segmentation diagrams
