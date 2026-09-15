@@ -6,6 +6,9 @@ This SOC capstone project simulated a security investigation within a healthcare
 
 The project focused on identifying an internal threat, investigating the attack path, analyzing network traffic, detecting malicious activity through a SIEM, and implementing security controls to contain and prevent further unauthorized access.
 
+Read Full Report here
+https://github.com/Beebee-24/SOC-Analysis-for-Medicore-Health-System/blob/main/SOC%20-%20Threat%20Detection%20Capstone%20Report.%20pdf.pdf
+
 ## Objectives
 
 * Design and assess a segmented healthcare network.
